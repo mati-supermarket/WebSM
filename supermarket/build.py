@@ -88,7 +88,14 @@ def header(current, pre=""):
         '<a href="{}{}"{}>{}</a>'.format(
             pre, href, ' aria-current="page"' if href == current else "", label)
         for label, href in NAV)
-    es_path = "es/services.html" if current == "services.html" else "es/"
+    es_routes = {
+        "services.html": "es/services.html",
+        "works.html": "es/works.html",
+        "about.html": "es/about.html",
+        "reel.html": "es/reel.html",
+        "contact.html": "es/contact.html",
+    }
+    es_path = "es/works.html" if pre else es_routes.get(current, "es/")
     links += f'<a href="{pre}{es_path}" lang="es" aria-label="View in Spanish">ES</a>'
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="header">
@@ -735,7 +742,10 @@ for i in range(len(WORKS)):
 print("wrote", len(WORKS), "project pages")
 
 # ------------------------------------------------------------- SEO: sitemap + robots
-all_paths = [filename for filename, *_ in PAGES] + [f"work/{slug}.html" for _, slug in WORKS]
+all_paths = [filename for filename, *_ in PAGES] + [
+    "es/", "es/services.html", "es/works.html",
+    "es/about.html", "es/reel.html", "es/contact.html",
+] + [f"work/{slug}.html" for _, slug in WORKS]
 
 urls = "\n".join(
     f"  <url><loc>{DOMAIN}/{p}</loc></url>" for p in all_paths
