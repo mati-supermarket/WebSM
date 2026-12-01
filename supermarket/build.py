@@ -88,6 +88,8 @@ def header(current, pre=""):
         '<a href="{}{}"{}>{}</a>'.format(
             pre, href, ' aria-current="page"' if href == current else "", label)
         for label, href in NAV)
+    es_path = "es/services.html" if current == "services.html" else "es/"
+    links += f'<a href="{pre}{es_path}" lang="es" aria-label="View in Spanish">ES</a>'
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="header">
   <div class="header__inner">
