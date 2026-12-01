@@ -227,7 +227,7 @@ home_body = f"""<section class="hero">
   </button>
   <div class="hero__overlay">
   <div class="hero__overlay-inner">
-    <h1 class="hero__line">We are Supermarket. A global force of creativity.</h1>
+    <h1 class="hero__line">Independent creative and design agency for branding.</h1>
     <p class="hero__side">Effective, no excuses.<br>Independent since 2009</p>
   </div>
 </div>
@@ -235,19 +235,18 @@ home_body = f"""<section class="hero">
 
 <section class="section wrap">
   <div class="statement">
-    <h2 class="display">Where human creativity meets the power of AI</h2>
+    <h2 class="display">We build distinctive brands through strategy, design and creative production.</h2>
     <div>
-      <p class="lede">An independent agency, a design studio, and a production company, working across
-      Buenos Aires, Miami and Madrid.</p>
-      <p style="margin-top:22px"><a class="btn btn--ghost" href="services.html">See what we do</a></p>
+      <p class="lede">From Buenos Aires, Miami and Madrid, we help brands across Latin America and the United States turn strategy into identities, campaigns and digital experiences.</p>
+      <p style="margin-top:22px"><a class="btn btn--ghost" href="services.html">Explore our services</a></p>
     </div>
   </div>
 </section>
 
 <section class="section--tight wrap">
   <div class="pagehead__row" style="margin-bottom:28px">
-    <h2 class="subtitle">Last works</h2>
-    <a class="meta" href="works.html" style="color:var(--ink)">All works</a>
+    <h2 class="subtitle">Recent projects</h2>
+    <a class="meta" href="works.html" style="color:var(--ink)">View all projects</a>
   </div>
   <div class="cards">
 {chr(10).join(cards)}
@@ -257,21 +256,21 @@ home_body = f"""<section class="hero">
 # ------------------------------------------------------------------ SERVICES
 SERVICES = [
     ("Branding and advertising",
-     "From billboards to identity toolkits, our team handles every aspect your business needs.",
+     "We create brand strategies, visual identities and advertising campaigns for a clear, consistent presence across every touchpoint.",
      ["Brand Identity", "Brand Strategy", "Brand Character", "Art direction",
       "Character Development", "Advertising &amp; Creativity",
       "Packaging", "Point of Purchase Media", "Innovation"], IMG["gif_brand"]),
-    ("Films and production",
-     "Watch your ideas come to life with a full production and post-production service that launches your story to the next level.",
+    ("Film and video production",
+     "From filming and editing to motion graphics and 3D, we produce content for brand campaigns and digital channels.",
      ["Filming", "Production &amp; Post-Production", "Motion Graphics", "3D Rendering",
       "Screenwriting", "Animation", "Story Boarding", "Sound Editing"], IMG["gif_film"]),
-    ("Strategy and media content",
-     "Watch your business take off with a complete plan designed to launch your project to new heights.",
+    ("Content strategy and social media",
+     "We plan social media, develop campaign content and manage publishing, using performance data to improve what reaches your audience.",
      ["Social Media Strategy Plans", "Ads Campaign Creation", "Media Content Design",
       "Data &amp; Metric Analytics", "Creativity &amp; Innovation in Trends",
       "Social Media Management", "Content Scheduling"], IMG["gif_strat"]),
     ("UX/UI design",
-     "Launch your digital product with a UX/UI design that connects, engages, and elevates your user experience.",
+     "We design websites and mobile apps around user needs, from research and information architecture to prototypes and usability testing.",
      ["Information Architecture", "Wire Framing", "User Flows &amp; Journeys",
       "UI Kits &amp; Design Systems", "Prototyping &amp; Usability Testing", "Web Design",
       "Mobile Apps Design", "UX Research"], IMG["gif_ux"]),
@@ -290,14 +289,14 @@ for name, copy, items, media in SERVICES:
 
 services_body = f"""<section class="pagehead wrap">
   <div class="pagehead__row">
-    <h1 class="display">All the creative solutions you need</h1>
+    <h1 class="display">Branding, creative and design services for brands</h1>
     <ul class="meta" style="min-width:260px">
       <li>Insightful strategy</li><li>Impactful creative</li><li>Smart production</li>
     </ul>
   </div>
-  <p class="prose" style="margin-top:clamp(32px,4vw,56px)">We take care of your project from the very
-  first interaction, with a multidisciplinary team dedicated to offering the best solutions to achieve
-  the results you're looking for.</p>
+  <p class="prose" style="margin-top:clamp(32px,4vw,56px)">We develop brand strategy, visual identities,
+  advertising campaigns and digital experiences, then produce the content that brings them to life.
+  Based in Buenos Aires, Miami and Madrid, we work with brands across Latin America and the United States.</p>
 </section>
 
 <section class="wrap section--tight" style="padding-top:0">
@@ -525,8 +524,10 @@ contact_body = f"""<section class="pagehead wrap">
 </section>"""
 
 PAGES = [
-    ("index.html", "Home", "index.html", home_body, "We are Supermarket. A global force of creativity."),
-    ("services.html", "Services", "services.html", services_body, "All the creative solutions you need."),
+    ("index.html", "Creative and Design Agency for Branding", "index.html", home_body,
+     "Creative and design agency for branding, campaigns and production. Based in Buenos Aires, Miami and Madrid, working across Latin America and the United States."),
+    ("services.html", "Branding Agency & Creative Design Services", "services.html", services_body,
+     "Brand strategy, visual identity, advertising, packaging, film production, content and UX/UI from a creative and design agency in Buenos Aires, Miami and Madrid."),
     ("works.html", "Works", "works.html", works_body, "Selected work by Supermarket."),
     ("about.html", "About", "about.html", about_body, "Learn more about us."),
     ("reel.html", "Reels", "reel.html", reel_body, "Our reels."),
