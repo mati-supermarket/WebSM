@@ -80,29 +80,50 @@ POOL = [IMG["board"], IMG["abstract"], IMG["of1"], IMG["of2"], IMG["of3"],
 NAV = [("Home", "index.html"), ("Services", "services.html"), ("Works", "works.html"),
        ("About", "about.html"), ("Reels", "reel.html"), ("Contact", "contact.html")]
 
+PAGE_ROUTES = {
+    "index.html": "",
+    "services.html": "services/",
+    "works.html": "works/",
+    "about.html": "about/",
+    "reel.html": "reel.html",
+    "contact.html": "contact/",
+}
+PUBLIC_ROUTES = {
+    name: "/" + route if route else "/"
+    for name, route in PAGE_ROUTES.items()
+}
+SPANISH_ROUTES = {
+    "services.html": "/es/services/",
+    "works.html": "/es/works/",
+    "about.html": "/es/about/",
+    "reel.html": "/es/reel.html",
+    "contact.html": "/es/contact/",
+}
+LANGUAGE_ROUTES = {
+    "": ("/", "/es/"),
+    "services/": ("/services/", "/es/services/"),
+    "works/": ("/works/", "/es/works/"),
+    "about/": ("/about/", "/es/about/"),
+    "reel.html": ("/reel.html", "/es/reel.html"),
+    "contact/": ("/contact/", "/es/contact/"),
+}
+
 WORK_BASE = "work/"          # local project pages
 
 
 def header(current, pre=""):
     links = "".join(
         '<a href="{}"{}>{}</a>'.format(
-            "/" if href == "index.html" else pre + href,
+            PUBLIC_ROUTES[href],
             ' aria-current="page"' if href == current else "", label)
         for label, href in NAV)
-    es_routes = {
-        "services.html": "es/services.html",
-        "works.html": "es/works.html",
-        "about.html": "es/about.html",
-        "reel.html": "es/reel.html",
-        "contact.html": "es/contact.html",
-    }
-    es_path = "es/works.html" if pre else es_routes.get(current, "es/")
-    links += f'<a href="{pre}{es_path}" lang="es" aria-label="View in Spanish">ES</a>'
+    es_path = "/es/works/" if pre else SPANISH_ROUTES.get(current, "/es/")
+    links += f'<a href="{es_path}" lang="es" aria-label="View in Spanish">ES</a>'
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="header">
   <div class="header__inner">
     <a class="brand" href="/" aria-label="Supermarket, home">
-      <img class="brand__mark" src="assets/images/logo.svg" alt="Supermarket">
+      <img class="brand__mark" src="{pre}assets/images/logo.svg" alt="Supermarket">
     </a>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" data-open="false" aria-label="Main">{links}</nav>
@@ -152,8 +173,16 @@ def page(title, current, body, description="", pre="", path="", image=None):
     desc = f'\n  <meta name="description" content="{html.escape(desc_text)}">'
     canonical = f"{DOMAIN}/{path}"
     og_image = f"{DOMAIN}/{image or DEFAULT_OG_IMAGE}"
+    alternate_links = ""
+    if path in LANGUAGE_ROUTES:
+        en_path, es_path = LANGUAGE_ROUTES[path]
+        alternate_links = f"""
+  <link rel="alternate" hreflang="en" href="{DOMAIN}{en_path}">
+  <link rel="alternate" hreflang="es-419" href="{DOMAIN}{es_path}">
+  <link rel="alternate" hreflang="x-default" href="{DOMAIN}{en_path}">"""
     social = f"""
   <link rel="canonical" href="{canonical}">
+{alternate_links}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Supermarket">
   <meta property="og:title" content="{html.escape(full_title)}">
@@ -239,7 +268,7 @@ home_body = f"""<section class="hero">
     <h2 class="display">We build distinctive brands through strategy, design and creative production.</h2>
     <div>
       <p class="lede">From Buenos Aires, Miami and Madrid, we help brands across Latin America and the United States turn strategy into identities, campaigns and digital experiences.</p>
-      <p style="margin-top:22px"><a class="btn btn--ghost" href="services.html">Explore our services</a></p>
+      <p style="margin-top:22px"><a class="btn btn--ghost" href="/services/">Explore our services</a></p>
     </div>
   </div>
 </section>
@@ -247,7 +276,7 @@ home_body = f"""<section class="hero">
 <section class="section--tight wrap">
   <div class="pagehead__row" style="margin-bottom:28px">
     <h2 class="subtitle">Recent projects</h2>
-    <a class="meta" href="works.html" style="color:var(--ink)">View all projects</a>
+    <a class="meta" href="/works/" style="color:var(--ink)">View all projects</a>
   </div>
   <div class="cards">
 {chr(10).join(cards)}
@@ -536,7 +565,22 @@ PAGES = [
 ]
 
 for filename, title, current, body, desc in PAGES:
-    (OUT / filename).write_text(page(title, current, body, desc, path=filename), encoding="utf-8")
+    route = PAGE_ROUTES[filename]
+    rendered = page(title, current, body, desc, path=route)
+    (OUT / filename).write_text(rendered, encoding="utf-8")
+    if route.endswith("/"):
+        clean_page = rendered
+        for old, new in (
+            ('href="assets/', 'href="../assets/'),
+            ('src="assets/', 'src="../assets/'),
+            ('data-src="assets/', 'data-src="../assets/'),
+            ('data-img="assets/', 'data-img="../assets/'),
+            ('href="work/', 'href="../work/'),
+        ):
+            clean_page = clean_page.replace(old, new)
+        route_file = OUT / route / "index.html"
+        route_file.parent.mkdir(parents=True, exist_ok=True)
+        route_file.write_text(clean_page, encoding="utf-8")
     print("wrote", filename)
 
 # =====================================================================
@@ -709,7 +753,7 @@ def project_page(i):
 
     body = f"""<article class="work">
   <header class="wrap work__head">
-    <a class="work__back" href="../works.html">All works</a>
+    <a class="work__back" href="/works/">All works</a>
     <h1 class="display work__title">{name}</h1>
     <dl class="rail">{rail}</dl>
   </header>
@@ -744,9 +788,9 @@ for i in range(len(WORKS)):
 print("wrote", len(WORKS), "project pages")
 
 # ------------------------------------------------------------- SEO: sitemap + robots
-all_paths = [filename for filename, *_ in PAGES] + [
-    "es/", "es/services.html", "es/works.html",
-    "es/about.html", "es/reel.html", "es/contact.html",
+all_paths = [PAGE_ROUTES[filename] for filename, *_ in PAGES] + [
+    "es/", "es/services/", "es/works/",
+    "es/about/", "es/reel.html", "es/contact/",
 ] + [f"work/{slug}.html" for _, slug in WORKS]
 
 urls = "\n".join(
