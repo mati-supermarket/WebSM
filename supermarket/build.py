@@ -85,8 +85,9 @@ WORK_BASE = "work/"          # local project pages
 
 def header(current, pre=""):
     links = "".join(
-        '<a href="{}{}"{}>{}</a>'.format(
-            pre, href, ' aria-current="page"' if href == current else "", label)
+        '<a href="{}"{}>{}</a>'.format(
+            "/" if href == "index.html" else pre + href,
+            ' aria-current="page"' if href == current else "", label)
         for label, href in NAV)
     es_routes = {
         "services.html": "es/services.html",
@@ -100,7 +101,7 @@ def header(current, pre=""):
     return f"""<a class="skip" href="#main">Skip to content</a>
 <header class="header">
   <div class="header__inner">
-    <a class="brand" href="{pre}index.html" aria-label="Supermarket, home">
+    <a class="brand" href="/" aria-label="Supermarket, home">
       <img class="brand__mark" src="assets/images/logo.svg" alt="Supermarket">
     </a>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
