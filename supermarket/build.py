@@ -167,12 +167,44 @@ FOOTER = """<footer class="footer">
 </footer>"""
 
 
-def page(title, current, body, description="", pre="", path="", image=None):
+def page(title, current, body, description="", pre="", path="", image=None, schema_data=None):
     full_title = f"{title} — Supermarket"
     desc_text = description or "Supermarket is a global creative agency."
     desc = f'\n  <meta name="description" content="{html.escape(desc_text)}">'
     canonical = f"{DOMAIN}/{path}"
     og_image = f"{DOMAIN}/{image or DEFAULT_OG_IMAGE}"
+    structured_data = ""
+    if schema_data is None and path == "":
+        organization = {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": f"{DOMAIN}/#organization",
+            "name": "Supermarket Agency",
+            "alternateName": "Supermarket",
+            "url": f"{DOMAIN}/",
+            "logo": f"{DOMAIN}/{DEFAULT_OG_IMAGE}",
+            "description": desc_text,
+            "areaServed": [
+                {"@type": "Place", "name": "Latin America"},
+                {"@type": "Country", "name": "United States"},
+            ],
+            "founder": [
+                {"@type": "Person", "name": "Martín Marinovic"},
+                {"@type": "Person", "name": "Andrés Schmisser"},
+            ],
+            "sameAs": [
+                "https://www.instagram.com/wearesupermarket/",
+                "https://www.linkedin.com/company/supermarketbrands/",
+            ],
+        }
+        schema_data = organization
+    if schema_data is not None:
+        structured_json = json.dumps(schema_data, ensure_ascii=False).replace("<", "\\u003c")
+        structured_data = (
+            '\n  <script type="application/ld+json">'
+            + structured_json
+            + "</script>"
+        )
     alternate_links = ""
     if path in LANGUAGE_ROUTES:
         en_path, es_path = LANGUAGE_ROUTES[path]
@@ -192,7 +224,7 @@ def page(title, current, body, description="", pre="", path="", image=None):
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{html.escape(full_title)}">
   <meta name="twitter:description" content="{html.escape(desc_text)}">
-  <meta name="twitter:image" content="{og_image}">"""
+  <meta name="twitter:image" content="{og_image}">{structured_data}"""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -559,7 +591,8 @@ PAGES = [
     ("services.html", "Branding Agency & Creative Design Services", "services.html", services_body,
      "Brand strategy, visual identity, advertising, packaging, film production, content and UX/UI from a creative and design agency in Buenos Aires, Miami and Madrid."),
     ("works.html", "Works", "works.html", works_body, "Selected work by Supermarket."),
-    ("about.html", "About", "about.html", about_body, "Learn more about us."),
+    ("about.html", "About | Creative and Branding Agency", "about.html", about_body,
+     "Meet Supermarket, an independent creative and design agency for branding, based in Buenos Aires, Miami and Madrid and serving Latin America and the US."),
     ("reel.html", "Reels", "reel.html", reel_body, "Our reels."),
     ("contact.html", "Contact", "contact.html", contact_body, "Super results start here."),
 ]
@@ -709,6 +742,58 @@ def module_html(kind, payload, pre=""):
     return ""
 
 
+def project_schema(name, slug, project, description, image):
+    canonical = f"{DOMAIN}/work/{slug}.html"
+    image_url = image if image.startswith(("http://", "https://")) else f"{DOMAIN}/{image.lstrip('/')}"
+    creative_work = {
+        "@type": "CreativeWork",
+        "@id": f"{canonical}#creativework",
+        "name": name,
+        "description": description,
+        "url": canonical,
+        "image": image_url,
+        "inLanguage": "en",
+        "creator": {"@id": f"{DOMAIN}/#organization"},
+    }
+    if project.get("client"):
+        creative_work["about"] = {
+            "@type": "Organization",
+            "name": project["client"],
+        }
+    if project.get("services"):
+        creative_work["keywords"] = project["services"]
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            creative_work,
+            {
+                "@type": "BreadcrumbList",
+                "@id": f"{canonical}#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": f"{DOMAIN}/",
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Works",
+                        "item": f"{DOMAIN}/works/",
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": name,
+                        "item": canonical,
+                    },
+                ],
+            },
+        ],
+    }
+
+
 def project_page(i):
     pre = "../"                      # las fichas viven en work/
     name, slug = WORKS[i]
@@ -776,9 +861,11 @@ def project_page(i):
   </nav>
 </article>"""
 
-    return page(name, "works.html", body,
-                d.get("intro", "")[:150] or f"{name} — a Supermarket project.", pre=pre,
-                path=f"work/{slug}.html", image=d.get("hero"))
+    description = d.get("intro", "") or f"{name} — a Supermarket project."
+    project_image = d.get("hero") or POOL[i % len(POOL)]
+    return page(name, "works.html", body, description, pre=pre,
+                path=f"work/{slug}.html", image=project_image,
+                schema_data=project_schema(name, slug, d, description, project_image))
 
 
 workdir = OUT / "work"

@@ -24,13 +24,61 @@
   <link rel="stylesheet" href="../assets/styles.css">
   <script src="../assets/page-transition.js"></script>
   <link rel="expect" href="#main" blocking="render">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wearesupermarket.com/work/club-de-la-cerveza.html#creativework",
+      "name": "Club de la Cerveza",
+      "description": "Development of visual communication and digital content for Club de la Cerveza, combining creativity, design, and art direction to connect the brand with its community.",
+      "url": "https://www.wearesupermarket.com/work/club-de-la-cerveza.html",
+      "image": "https://www.wearesupermarket.com/assets/images/Works/ClubDeLaCerveza/ClubDeLaCervezaBanner.webp",
+      "inLanguage": "en",
+      "creator": {
+        "@id": "https://www.wearesupermarket.com/#organization"
+      },
+      "about": {
+        "@type": "Organization",
+        "name": "Club de la Cerveza"
+      },
+      "keywords": "Social Media Strategy, Art Direction, Design, Content Production"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wearesupermarket.com/work/club-de-la-cerveza.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.wearesupermarket.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Works",
+          "item": "https://www.wearesupermarket.com/works/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Club de la Cerveza",
+          "item": "https://www.wearesupermarket.com/work/club-de-la-cerveza.html"
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header">
   <div class="header__inner">
     <a class="brand" href="/" aria-label="Supermarket, home">
-      <img class="brand__mark" src="assets/images/logo.svg" alt="Supermarket">
+      <img class="brand__mark" src="../assets/images/logo.svg" alt="Supermarket">
     </a>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" data-open="false" aria-label="Main"><a href="/">Home</a><a href="/services/">Services</a><a href="/works/" aria-current="page">Works</a><a href="/about/">About</a><a href="../reel.html">Reels</a><a href="/contact/">Contact</a><a href="/es/works/" lang="es" aria-label="View in Spanish">ES</a></nav>
