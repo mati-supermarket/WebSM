@@ -289,7 +289,7 @@ home_body = f"""<section class="hero">
   </button>
   <div class="hero__overlay">
   <div class="hero__overlay-inner">
-    <h1 class="hero__line">Independent creative and design agency for branding.</h1>
+    <h2 class="hero__line">We are Supermarket. A global force of creativity.</h2>
     <p class="hero__side">Effective, no excuses.<br>Independent since 2009</p>
   </div>
 </div>
@@ -297,7 +297,7 @@ home_body = f"""<section class="hero">
 
 <section class="section wrap">
   <div class="statement">
-    <h2 class="display">We build distinctive brands through strategy, design and creative production.</h2>
+    <h1 class="display">Supermarket: a branding and creative agency for brands across Latin America and the US</h1>
     <div>
       <p class="lede">From Buenos Aires, Miami and Madrid, we help brands across Latin America and the United States turn strategy into identities, campaigns and digital experiences.</p>
       <p style="margin-top:22px"><a class="btn btn--ghost" href="/services/">Explore our services</a></p>
