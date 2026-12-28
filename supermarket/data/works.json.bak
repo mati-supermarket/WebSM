@@ -1,0 +1,3571 @@
+{
+  "works": [
+    {
+      "name": "Swift Picante",
+      "url": "/work/swift-picante.html",
+      "image": "/assets/images/Works/Swift/swift-picantes-portada.webp",
+      "hero": "/assets/images/Works/Swift/swift-picantes-portada.webp",
+      "alt": "Swift Picante",
+      "media": [
+        {
+          "src": "/assets/images/Works/Swift/swift-picantes-Artboard1.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-picantes-Artboard2.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-GIFUntables.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-picantes-Artboard3.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-picantes-Artboard4.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-picantes-words.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-picantes-billboard.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-GIFSabrosos.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-picantes-Artboard8.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-picantes-Artboard9.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-picantes-Artboard10.png",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Creative development and design of an integrated campaign to launch Swift’s new spicy spreads, featuring a dynamic visual identity adaptable to multiple touchpoints.",
+      "quote": "",
+      "order": 24,
+      "featured": true,
+      "featuredOrder": 2
+    },
+    {
+      "name": "Swift Verano",
+      "url": "/work/swift-verano.html",
+      "image": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-hero.webp",
+      "hero": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-hero.webp",
+      "alt": "Swift Verano",
+      "media": [
+        {
+          "src": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT_VeranoMundial_2526_CasoSM-09.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Concept development, art direction, and design of a summer campaign that combined the spirit of the World Cup with brand activations on beaches, at points of sale, and in dining venues.",
+      "quote": "",
+      "order": 18,
+      "featured": true,
+      "featuredOrder": 1
+    },
+    {
+      "name": "Ficohsa ¡Gana un carro por mes!",
+      "url": "/work/ficohsa-gana-un-carro-por-mes.html",
+      "image": "/assets/images/Works/Ficohsa/ficohsa-carro-hero.webp",
+      "hero": "/assets/images/Works/Ficohsa/ficohsa-carro-hero.webp",
+      "alt": "Ficohsa ¡Gana un carro por mes!",
+      "media": [
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-Artboard1.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-Artboard3.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-Artboard2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-Artboard4.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-Artboard5.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-autoFINAL.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-Artboard6.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-Artboard8.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-Artboard9.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/ficohsa-carro-Artboard10.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Strategic development and visual identity creation for a six-month promotional campaign, featuring a graphic system designed to deliver impact and consistency across multiple formats.",
+      "quote": "",
+      "order": 8,
+      "featured": true,
+      "featuredOrder": 3
+    },
+    {
+      "name": "Barça Games Social Media",
+      "url": "/work/barca-games-social-media.html",
+      "image": "/assets/images/Works/Barca-Games/barca-games-social-hero.webp",
+      "hero": "/assets/images/Works/Barca-Games/barca-games-social-hero.webp",
+      "alt": "Barça Games Social Media",
+      "media": [
+        {
+          "src": "/assets/images/Works/Barca-Games/PORTADA-CHRISTMAS.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/CasoBG-Redes-05.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/CasoBG-Redes-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/CasoBG-Redes-Artboard3.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/PORTADA-KINGS.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/CasoBG-Redes-06.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/POSTEOS.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/CasoBG-Redes-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/PORTADA-CARNAVAL.gif",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/CasoBG-Redes-11.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/SALTO.webp",
+          "type": "image",
+          "layout": "pair"
+        }
+      ],
+      "intro": "Creative strategy, art direction, and digital content production for social media, including animated assets and themed campaigns designed to connect with FC Barcelona fans.",
+      "quote": "",
+      "order": 14,
+      "featured": true,
+      "featuredOrder": 4
+    },
+    {
+      "name": "Ficohsa Mastercard AA",
+      "url": "/work/ficohsa-tarjeta-mastercard.html",
+      "image": "/assets/images/Works/Ficohsa/FICOHSA-card-hero.webp",
+      "hero": "/assets/images/Works/Ficohsa/FICOHSA-card-hero.webp",
+      "alt": "Ficohsa Mastercard AA",
+      "media": [
+        {
+          "src": "/assets/images/Works/Ficohsa/FICOHSA-card-CasoSM-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/FICOHSA-card-CasoSM-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/FICOHSA-card-CasoSM-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/FICOHSA-card-CasoSM-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/FICOHSA-card-CasoSM-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/FICOHSA-card-CasoSM-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/FICOHSA-card-CasoSM-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Ficohsa/FICOHSA-card-CasoSM-08.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Creative concept development, art direction, and asset production for the launch of the Ficohsa Mastercard AAdvantage card, bringing travel benefits together through an integrated communication strategy.",
+      "quote": "",
+      "order": 54,
+      "featured": true,
+      "featuredOrder": 5
+    },
+    {
+      "name": "OKY Digital",
+      "url": "/work/oky-digital.html",
+      "image": "/assets/images/Works/Oky/oky-digital-hero.webp",
+      "hero": "/assets/images/Works/Oky/oky-digital-hero.webp",
+      "alt": "OKY Digital",
+      "media": [
+        {
+          "src": "/assets/videos/OKY/oky-digital-01.mp4",
+          "type": "video",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-06.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-07.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-09.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-10.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-digital-11.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Brand identity development and digital experience design for OKY and OKY Business, integrating strategy, information architecture, and intuitive interfaces tailored to different audiences.",
+      "quote": "",
+      "order": 15,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Swift Veggies",
+      "url": "/work/swift-veggies.html",
+      "image": "/assets/images/Works/Swift/SWIFT-Veggie-hero.webp",
+      "hero": "/assets/images/Works/Swift/SWIFT-Veggie-hero.webp",
+      "alt": "Swift Veggies",
+      "media": [
+        {
+          "src": "/assets/images/Works/Swift/SWIFT-Veggie-CasoSM-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT-Veggie-logo.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT-Veggie-CasoSM-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT-Veggie-CasoSM-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT-Veggie-BusinessCard.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT-Veggie-CasoSM-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT-Veggie-CasoSM-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT-Veggie-CasoSM-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/SWIFT-Veggie-logo.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Creation of the visual universe and communication strategy for the launch of Swift Veggies, including brand identity, social media assets, and point-of-sale materials.",
+      "quote": "",
+      "order": 32,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Swift Categorías",
+      "url": "/work/swift-categorias.html",
+      "image": "/assets/images/Works/Swift/swift-categorias-hero.webp",
+      "hero": "/assets/images/Works/Swift/swift-categorias-hero.webp",
+      "alt": "Swift Categorías",
+      "media": [
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-grupo-foto2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM_Portada.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-grupo-foto1.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM-09.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift/swift-categorias-CasoSM-10.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of a new visual and communication architecture for Swift’s product categories, from naming and identity to photography production and commercial applications.",
+      "quote": "",
+      "order": 21,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Tienda La Virginia",
+      "url": "/work/tienda-la-virginia.html",
+      "image": "/assets/images/Works/La_Virginia/LV-tienda-hero.webp",
+      "hero": "/assets/images/Works/La_Virginia/LV-tienda-hero.webp",
+      "alt": "Tienda La Virginia",
+      "media": [
+        {
+          "src": "/assets/images/Works/La_Virginia/LV-tienda-gif1.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/La_Virginia/LV-tienda-img1.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/La_Virginia/LV-tienda-gif2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/La_Virginia/LV-tienda-gif3.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/La_Virginia/LV-tienda-img2.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Strategic redesign of La Virginia’s e-commerce platform, optimizing the user experience, navigation, and visual system to create a clearer, more functional, and more engaging online store.",
+      "quote": "",
+      "order": 9,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Método UCEMA",
+      "url": "/work/metodo-ucema.html",
+      "image": "/assets/images/Works/UCEMA/UCEMA-Metodo_01.webp",
+      "hero": "/assets/images/Works/UCEMA/UCEMA-Metodo_01.webp",
+      "alt": "Método UCEMA",
+      "media": [
+        {
+          "src": "/assets/images/Works/UCEMA/UCEMA-Metodo_02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/UCEMA-Metodo_03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/UCEMA-Metodo_04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/UCEMA-Metodo_05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/UCEMA-Metodo_06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/UCEMA-Metodo_07.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of visual identity and creative communication for a UCEMA academic program, with a graphic system designed to convey clarity, approachability, and educational value.",
+      "quote": "",
+      "order": 10,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "P!CKERS by McCain",
+      "url": "/work/pickers-by-mccain.html",
+      "image": "/assets/images/Works/McCain/mccain-pickers-hero.webp",
+      "hero": "/assets/images/Works/McCain/mccain-pickers-hero.webp",
+      "alt": "P!CKERS by McCain",
+      "media": [
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-07.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-08.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-09.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/McCain/mccain-pickers-10.webp",
+          "type": "image",
+          "layout": "pair"
+        }
+      ],
+      "intro": "Creative development and production of advertising and commercial materials for P!CKERS, including catalogs, brochures, and assets for points of sale and food service venues.",
+      "quote": "",
+      "order": 11,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Aero Assist Handling",
+      "url": "/work/aero-assist-handling.html",
+      "image": "/assets/images/Works/Aeroassist/AA-handling-hero.webp",
+      "hero": "/assets/images/Works/Aeroassist/AA-handling-hero.webp",
+      "alt": "Aero Assist Handling",
+      "media": [
+        {
+          "src": "/assets/images/Works/Aeroassist/AA-handling-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Aeroassist/AA-handling-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Aeroassist/AA-handling-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Aeroassist/AA-handling-04.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Strategic creation of a new corporate identity, from logo design and art direction to the development of branded graphic and digital applications.",
+      "quote": "",
+      "order": 12,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Brand Character — Rob",
+      "url": "/work/brand-character-rob.html",
+      "image": "/assets/images/Works/Barca-Games/bg-rob-hero.webp",
+      "hero": "/assets/images/Works/Barca-Games/bg-rob-hero.webp",
+      "alt": "Brand Character — Rob",
+      "media": [
+        {
+          "src": "/assets/images/Works/Barca-Games/bg-rob-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/bg-rob-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/bg-rob-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/bg-rob-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/bg-rob-08.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/bg-rob-09.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/bg-rob-10.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/bg-rob-11.webp",
+          "type": "image",
+          "layout": "pair"
+        }
+      ],
+      "intro": "Conceptualization and development of Rob, the brand character for Barça Games, combining strategy, identity design, and animation to create a recognizable personality.",
+      "quote": "",
+      "order": 13,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Barça Games",
+      "url": "/work/barca-games.html",
+      "image": "/assets/images/Works/Barca-Games/barca-games-hero.webp",
+      "hero": "/assets/images/Works/Barca-Games/barca-games-hero.webp",
+      "alt": "Barça Games",
+      "media": [
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-03.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-04.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-07.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-09.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-10.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-11.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-12.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Barca-Games/barca-games-13.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of brand strategy, identity, and digital communication for Barça Games, combining creative content and animation to strengthen the connection with users.",
+      "quote": "",
+      "order": 4,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Revlon",
+      "url": "/work/revlon.html",
+      "image": "/assets/images/Works/Revlon/revlon-campaigns-hero.webp",
+      "hero": "/assets/images/Works/Revlon/revlon-campaigns-hero.webp",
+      "alt": "Revlon",
+      "media": [
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-02.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-03.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-05.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-07.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-08.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-09.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-10.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-11.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-12.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-13.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-campaigns-14.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-hero.jpg",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-02.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-03.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-07.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-08.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-09.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-10.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-11.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-12.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-13.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-love-14.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-01.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-02.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-03.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-04.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-05.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-07.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-08.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-09.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-colorburst-10.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-nate-hero.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-nate-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-nate-02.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-nate-03.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-nate-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-nate-05.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-nate-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Revlon/revlon-nate-07.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "",
+      "quote": "",
+      "order": 6,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Coca Cola",
+      "url": "/work/coca-cola.html",
+      "image": "/assets/images/Works/Cocacola/coca-cola-hero.webp",
+      "hero": "/assets/images/Works/Cocacola/coca-cola-hero.webp",
+      "alt": "Coca Cola",
+      "media": [],
+      "intro": "Development of point-of-purchase materials, social media assets, and large-format signage, featuring an appealing and consistent visual approach designed to increase product visibility, drive sales, and strengthen brand presence across multiple touchpoints.",
+      "quote": "",
+      "order": 16,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Izzi",
+      "url": "/work/izzi.html",
+      "image": "/assets/images/Works/Izzi/izzi-hero.png",
+      "hero": "/assets/images/Works/Izzi/izzi-hero.png",
+      "alt": "Izzi",
+      "media": [
+        {
+          "src": "/assets/images/Works/Izzi/izzi-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Izzi/izzi-02.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Izzi/izzi-03.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Izzi/izzi-04.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Izzi/izzi-05.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Izzi/izzi-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Izzi/izzi-07.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Izzi/izzi-08.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "",
+      "quote": "",
+      "order": 17,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Tigo Rebranding",
+      "url": "/work/tigo-rebranding.html",
+      "image": "/assets/images/Works/Tigo/tigo-rebrand-hero.webp",
+      "hero": "/assets/images/Works/Tigo/tigo-rebrand-hero.webp",
+      "alt": "Tigo Rebranding",
+      "media": [
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-02.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-03.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-04.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-05.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-07.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-09.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-10.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-11.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-12.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-13.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-14.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-15.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-16.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-17.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-18.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-19.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-20.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-21.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-22.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-23.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-24.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-rebrand-25.webp",
+          "type": "image",
+          "layout": "pair"
+        }
+      ],
+      "intro": "Development and implementation of a refreshed visual identity for Tigo, with a graphic system designed to strengthen brand consistency and recognition.",
+      "quote": "",
+      "order": 3,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Sodastream",
+      "url": "/work/sodastream.html",
+      "image": "/assets/images/Works/Sodastream/sodastream-hero.webp",
+      "hero": "/assets/images/Works/Sodastream/sodastream-hero.webp",
+      "alt": "Sodastream",
+      "media": [
+        {
+          "src": "/assets/images/Works/Sodastream/sodastream-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Sodastream/sodastream-02.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Sodastream/sodastream-03.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Sodastream/sodastream-04.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Sodastream/sodastream-05.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Sodastream/sodastream-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Sodastream/sodastream-07.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Sodastream/sodastream-08.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Sodastream/sodastream-09.webp",
+          "type": "image",
+          "layout": "pair"
+        }
+      ],
+      "intro": "Design of various corporate and promotional materials for digital channels, including catalogs and sales sheets.",
+      "quote": "",
+      "order": 19,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Nubceo",
+      "url": "/work/nubceo.html",
+      "image": "/assets/images/Works/Nubceo/nubceo-hero.webp",
+      "hero": "/assets/images/Works/Nubceo/nubceo-hero.webp",
+      "alt": "Nubceo",
+      "media": [
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-09.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-10.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-11.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-12.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-13.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-14.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-15.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Nubceo/nubceo-16.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "End-to-end brand creation, from conceptualization and identity design to the development of a consistent visual system for different applications and communications.",
+      "quote": "",
+      "order": 20,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Tigo Money",
+      "url": "/work/tigo-money.html",
+      "image": "/assets/images/Works/Tigo/tigo-money-hero.webp",
+      "hero": "/assets/images/Works/Tigo/tigo-money-hero.webp",
+      "alt": "Tigo Money",
+      "media": [
+        {
+          "src": "/assets/videos/tigo-money-01.mp4",
+          "type": "video",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-09.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-10.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-11.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-12.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-13.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-14.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-15.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-16.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-17.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-18.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-19.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-20.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigo/tigo-money-21.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Strategic development and end-to-end production of a multiplatform advertising campaign, including filming, photography, post-production, visual effects, and media planning.",
+      "quote": "",
+      "order": 2,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Prester",
+      "url": "/work/prester.html",
+      "image": "/assets/images/Works/Prester/prester-hero.jpg",
+      "hero": "/assets/images/Works/Prester/prester-hero.jpg",
+      "alt": "Prester",
+      "media": [
+        {
+          "src": "/assets/images/Works/Prester/prester-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prester/prester-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prester/prester-03.jpg",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prester/prester-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prester/prester-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prester/prester-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prester/prester-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prester/prester-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prester/prester-09.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Branding, visual identity, and user experience development for a financial services brand, combining clarity, trust, and functionality across digital touchpoints.",
+      "quote": "",
+      "order": 22,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Facebank",
+      "url": "/work/facebank.html",
+      "image": "/assets/images/Works/Facebank/facebank-hero.webp",
+      "hero": "/assets/images/Works/Facebank/facebank-hero.webp",
+      "alt": "Facebank",
+      "media": [
+        {
+          "src": "/assets/images/Works/Facebank/facebank-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Facebank/facebank-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Facebank/facebank-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Facebank/facebank-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Facebank/facebank-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Facebank/facebank-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Facebank/facebank-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Facebank/facebank-08.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Comprehensive corporate identity refresh and digital campaign development to position Facebank among Latino audiences, with a visual system adaptable to different markets and channels.",
+      "quote": "",
+      "order": 23,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "UCEMA",
+      "url": "/work/ucema.html",
+      "image": "/assets/images/Works/UCEMA/ucema-brand-hero.webp",
+      "hero": "/assets/images/Works/UCEMA/ucema-brand-hero.webp",
+      "alt": "UCEMA",
+      "media": [
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-09.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-10.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-11.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-12.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-13.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-14.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-15.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-16.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-18.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-19.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-20.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-21.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-22.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/UCEMA/ucema-brand-23.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Institutional rebranding for Universidad del CEMA, from redefining its identity to creating a comprehensive visual system for its academic areas and communications.",
+      "quote": "",
+      "order": 1,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "PEISA",
+      "url": "/work/peisa.html",
+      "image": "/assets/images/Works/Peisa/peisa-hero.webp",
+      "hero": "/assets/images/Works/Peisa/peisa-hero.webp",
+      "alt": "PEISA",
+      "media": [
+        {
+          "src": "/assets/images/Works/Peisa/peisa-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Peisa/peisa-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Peisa/peisa-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Peisa/peisa-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Peisa/peisa-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Peisa/peisa-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Peisa/peisa-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Peisa/peisa-08.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Strategic and creative development of the “Más Peisa” campaign, including a positioning concept and communication system applied across print, digital media, and points of sale.",
+      "quote": "",
+      "order": 25,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Vireyes",
+      "url": "/work/vireyes.html",
+      "image": "/assets/images/Works/Vireyes/vireyes-hero.webp",
+      "hero": "/assets/images/Works/Vireyes/vireyes-hero.webp",
+      "alt": "Vireyes",
+      "media": [
+        {
+          "src": "/assets/images/Works/Vireyes/vireyes-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Vireyes/vireyes-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Vireyes/vireyes-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Vireyes/vireyes-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Vireyes/vireyes-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Vireyes/vireyes-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Vireyes/vireyes-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Vireyes/vireyes-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Vireyes/vireyes-09.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Creation of a premium corporate identity and packaging design for export meat products, combining visual differentiation, functionality, and high-quality presentation.",
+      "quote": "",
+      "order": 26,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Lati",
+      "url": "/work/lati.html",
+      "image": "/assets/images/Works/Lati/lati-hero.webp",
+      "hero": "/assets/images/Works/Lati/lati-hero.webp",
+      "alt": "Lati",
+      "media": [
+        {
+          "src": "/assets/images/Works/Lati/lati-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Lati/lati-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Lati/lati-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Lati/lati-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Lati/lati-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Lati/lati-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Lati/lati-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Lati/lati-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Lati/lati-09.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of naming, brand identity, and website design, building a cohesive visual and digital proposition for the brand’s presentation and positioning.",
+      "quote": "",
+      "order": 27,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Chocolates Arcor",
+      "url": "/work/chocolates-arcor.html",
+      "image": "/assets/images/Works/Arcor/chocolates-arcor-hero.webp",
+      "hero": "/assets/images/Works/Arcor/chocolates-arcor-hero.webp",
+      "alt": "Chocolates Arcor",
+      "media": [
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-08.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-09.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-10.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor/chocolates-arcor-11.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Creative packaging redesign for Cofler chocolates, including art direction, product image development, and display materials to strengthen shelf presence.",
+      "quote": "",
+      "order": 28,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Serenito",
+      "url": "/work/serenito.html",
+      "image": "/assets/images/Works/Serenito/serenito-hero.webp",
+      "hero": "/assets/images/Works/Serenito/serenito-hero.webp",
+      "alt": "Serenito",
+      "media": [
+        {
+          "src": "/assets/images/Works/Serenito/serenito-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Serenito/serenito-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Serenito/serenito-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Serenito/serenito-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Serenito/serenito-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Serenito/serenito-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Serenito/serenito-07.webp",
+          "type": "image",
+          "layout": "pair"
+        }
+      ],
+      "intro": "Development of visual identity and packaging design for Serenito, aiming to create appealing and consistent communication aligned with the brand’s universe.",
+      "quote": "",
+      "order": 29,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Oky",
+      "url": "/work/oky.html",
+      "image": "/assets/images/Works/Oky/oky-hero.webp",
+      "hero": "/assets/images/Works/Oky/oky-hero.webp",
+      "alt": "Oky",
+      "media": [
+        {
+          "src": "/assets/images/Works/Oky/oky-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Oky/oky-07.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Strategic development, creative concept, and campaign design for OKY, connecting the platform’s benefits with the emotional bonds between people and their loved ones.",
+      "quote": "",
+      "order": 30,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Felaban",
+      "url": "/work/felaban.html",
+      "image": "/assets/images/Works/Felaban/felaban-hero.webp",
+      "hero": "/assets/images/Works/Felaban/felaban-hero.webp",
+      "alt": "Felaban",
+      "media": [
+        {
+          "src": "/assets/images/Works/Felaban/felaban-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Felaban/felaban-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Felaban/felaban-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Felaban/felaban-04.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Felaban/felaban-05.webp",
+          "type": "image",
+          "layout": "pair"
+        }
+      ],
+      "intro": "Development of Facebank’s visual presence at FELABAN, including booth design, communication materials, and audiovisual assets to create a consistent brand experience.",
+      "quote": "",
+      "order": 31,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Stanley",
+      "url": "/work/stanley.html",
+      "image": "/assets/images/Works/Stanley/stanley-hero.webp",
+      "hero": "/assets/images/Works/Stanley/stanley-hero.webp",
+      "alt": "Stanley",
+      "media": [
+        {
+          "src": "/assets/images/Works/Stanley/stanley-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Stanley/stanley-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Stanley/stanley-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Stanley/stanley-04.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Stanley/stanley-05.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Stanley/stanley-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Stanley/stanley-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Stanley/stanley-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Stanley/stanley-09.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Strategic and creative development of a brand campaign, featuring an advertising concept and visual system designed to highlight the durability, quality, and resilience of its products.",
+      "quote": "",
+      "order": 7,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Eron",
+      "url": "/work/eron.html",
+      "image": "/assets/images/Works/Eron/eron-hero.webp",
+      "hero": "/assets/images/Works/Eron/eron-hero.webp",
+      "alt": "Eron",
+      "media": [
+        {
+          "src": "/assets/images/Works/Eron/eron-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Eron/eron-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Eron/eron-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Eron/eron-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Eron/eron-05.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Eron/eron-06.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Eron/eron-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Eron/eron-08.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Conceptualization, naming, and comprehensive identity development for D24, building a strong, contemporary brand associated with financial and technological innovation.",
+      "quote": "",
+      "order": 33,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Glenhaven",
+      "url": "/work/glenhaven.html",
+      "image": "/assets/images/Works/Glenhaven/glenhaven-hero.webp",
+      "hero": "/assets/images/Works/Glenhaven/glenhaven-hero.webp",
+      "alt": "Glenhaven",
+      "media": [
+        {
+          "src": "/assets/images/Works/Glenhaven/glenhaven-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Glenhaven/glenhaven-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Glenhaven/glenhaven-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Glenhaven/glenhaven-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Glenhaven/glenhaven-05.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Branding and packaging design for Glenhaven whisky, creating a visual identity that conveys sophistication, quality, and differentiation within its category.",
+      "quote": "",
+      "order": 34,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Delicia",
+      "url": "/work/delicia.html",
+      "image": "/assets/images/Works/Delicia/delicia-hero.webp",
+      "hero": "/assets/images/Works/Delicia/delicia-hero.webp",
+      "alt": "Delicia",
+      "media": [
+        {
+          "src": "/assets/images/Works/Delicia/delicia-01.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-02.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-03.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-04.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-05.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-06.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-07.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-08.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-09.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-10.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-11.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Delicia/delicia-12.webp",
+          "type": "image",
+          "layout": "pair"
+        }
+      ],
+      "intro": "Creation of the name, identity, and visual universe for Delicia, developing a distinctive brand personality inspired by the flavors and warmth of Latin culture.",
+      "quote": "",
+      "order": 35,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "GoGym",
+      "url": "/work/gogym.html",
+      "image": "/assets/images/Works/GoGym/GoGymBanner.webp",
+      "hero": "/assets/images/Works/GoGym/GoGymBanner.webp",
+      "alt": "GoGym",
+      "media": [
+        {
+          "src": "/assets/images/Works/GoGym/GoGymKV2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/GoGym/GoGymKV3.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/GoGym/GoGymKV4.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/GoGym/GoGymVarios.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/GoGym/GoGymMockupVertical.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/GoGym/GoGymKV5.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of visual strategy and social media content, integrating art direction, design, and digital asset production to strengthen brand communication.",
+      "quote": "",
+      "order": 36,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Arcor Frutas",
+      "url": "/work/arcor-frutas.html",
+      "image": "/assets/images/Works/Arcor-Frutas/ArcorFrutasBanner.webp",
+      "hero": "/assets/images/Works/Arcor-Frutas/ArcorFrutasBanner.webp",
+      "alt": "Arcor Frutas",
+      "media": [
+        {
+          "src": "/assets/images/Works/Arcor-Frutas/ArcorFrutasManzanaDurazno.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Arcor-Frutas/ArcorFrutasMockupCompotas.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Arcor-Frutas/ArcorFrutasMockupBebe.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Arcor-Frutas/ArcorFrutasCompotaMix.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor-Frutas/ArcorFrutasKVDurazno.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor-Frutas/ArcorFrutasGlobos.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of digital content and communication assets, featuring a graphic approach designed to highlight products and maintain a consistent visual presence across social media.",
+      "quote": "",
+      "order": 37,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Tigoooool",
+      "url": "/work/tigoooool.html",
+      "image": "/assets/images/Works/Tigoooool/TigooooolMockupEstadio.webp",
+      "hero": "/assets/images/Works/Tigoooool/TigooooolMockupEstadio.webp",
+      "alt": "Tigoooool",
+      "media": [
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolGrid.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolMockupVerticales.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolGrid2.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolGrid3.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolMockupEscaleras.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolMockupVarios.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolMockupVarios2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolMockupCarteles.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolGridVerticales.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Tigoooool/TigooooolGrid4.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of digital communication and creative content inspired by the world of football, combining art direction, design, and asset production for the Tigo brand.",
+      "quote": "",
+      "order": 38,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Clave",
+      "url": "/work/clave.html",
+      "image": "/assets/images/Works/Clave/ClaveBanner.webp",
+      "hero": "/assets/images/Works/Clave/ClaveBanner.webp",
+      "alt": "Clave",
+      "media": [
+        {
+          "src": "/assets/images/Works/Clave/ClavePhone.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Clave/ClaveMockupCartel.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Clave/ClaveSocialM.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Clave/ClavePhoneSocialM.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Clave/ClaveLaptopSocialM.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Clave/ClaveBleed.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Clave/ClaveMockupCartel2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Clave/ClaveMockupVerticales.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Clave/ClaveMockupColectivo.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of digital content and communication, with art direction and design of assets aimed at establishing a recognizable visual identity.",
+      "quote": "",
+      "order": 39,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Miller",
+      "url": "/work/miller.html",
+      "image": "/assets/images/Works/Miller/MillerBanner.webp",
+      "hero": "/assets/images/Works/Miller/MillerBanner.webp",
+      "alt": "Miller",
+      "media": [
+        {
+          "src": "/assets/images/Works/Miller/MillerMockupCartelColectivo.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Miller/MillerMockupCartel.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Miller/MillerExhibidor.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Miller/MillerMockupVarios.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Miller/MillerMockupCartelSubte.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of creative concepts and visual content for digital communication, combining strategy, design, and art direction across different formats.",
+      "quote": "",
+      "order": 40,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Rob Ortiz",
+      "url": "/work/rob-ortiz.html",
+      "image": "/assets/images/Works/RobOrtiz/RobOrtizThumb.webp",
+      "hero": "/assets/images/Works/RobOrtiz/RobOrtizBanner.webp",
+      "alt": "Rob Ortiz",
+      "media": [
+        {
+          "src": "/assets/images/Works/RobOrtiz/RobOrtizEstudio.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/RobOrtiz/RobOrtizPhone.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/RobOrtiz/RobOrtizGrid.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/RobOrtiz/RobOrtizMockupVarios.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/RobOrtiz/RobOrtizNotebook.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/RobOrtiz/RobOrtizVelas.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Development of communication identity and digital platform content, integrating art direction, design, and graphic production.",
+      "quote": "",
+      "order": 41,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Deconté",
+      "url": "/work/deconte.html",
+      "image": "/assets/images/Works/Deconte/DeconteLogo.webp",
+      "hero": "/assets/images/Works/Deconte/DeconteBanner.webp",
+      "alt": "Deconté",
+      "media": [
+        {
+          "src": "/assets/images/Works/Deconte/DeconteFloreros.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DeconteLetrero.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DeconteTarjeton.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DecontePackaging.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DeconteTazas.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DeconteDifusor.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DeconteLogos.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DeconteLaptop.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DeconteLogo.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DeconteExibidores.jpeg",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Deconte/DeconteTablet.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of visual strategy and social media content, with a design and art direction approach aimed at strengthening brand presence.",
+      "quote": "",
+      "order": 42,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Club de la Cerveza",
+      "url": "/work/club-de-la-cerveza.html",
+      "image": "/assets/images/Works/ClubDeLaCerveza/ClubDeLaCervezaBanner.webp",
+      "hero": "/assets/images/Works/ClubDeLaCerveza/ClubDeLaCervezaBanner.webp",
+      "alt": "Club de la Cerveza",
+      "media": [
+        {
+          "src": "/assets/images/Works/ClubDeLaCerveza/ClubDeLaCervezaSheet1.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/ClubDeLaCerveza/ClubDeLaCervezaSheet2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/ClubDeLaCerveza/ClubDeLaCervezaSheet3.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/ClubDeLaCerveza/ClubDeLaCervezaSheet4.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/ClubDeLaCerveza/ClubDeLaCervezaSheet5.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/ClubDeLaCerveza/ClubDeLaCervezaSheet6.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of visual communication and digital content for Club de la Cerveza, combining creativity, design, and art direction to connect the brand with its community.",
+      "quote": "",
+      "order": 43,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Swift Grasa",
+      "url": "/work/swift-grasa.html",
+      "image": "/assets/images/Works/Swift-Grasa/SwiftGrasaBanner.webp",
+      "hero": "/assets/images/Works/Swift-Grasa/SwiftGrasaBanner.webp",
+      "alt": "Swift Grasa",
+      "media": [
+        {
+          "src": "/assets/images/Works/Swift-Grasa/SwiftGrasaMockupSupermercado.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Swift-Grasa/SwiftGrasaMockupDelantal.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Swift-Grasa/SwiftGrasaMockupFacturas.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Swift-Grasa/SwiftGrasaBanner.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Packaging design, graphic assets, and communication content for Swift, featuring a visual approach designed to highlight the product and strengthen its brand presence",
+      "quote": "",
+      "order": 44,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Natural One",
+      "url": "/work/natural-one.html",
+      "image": "/assets/images/Works/Natural-One/NaturalOneThumb.webp",
+      "hero": "/assets/images/Works/Natural-One/NaturalOneBanner.webp",
+      "alt": "Natural One",
+      "media": [
+        {
+          "src": "/assets/images/Works/Natural-One/NaturalOneKV.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Natural-One/NaturalOneCarrusel.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Natural-One/NaturalOneMockupCartel.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Natural-One/NaturalOneKV2.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Natural-One/NaturalOneLogo.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Development of content and visual communication for Natural One, integrating art direction and design to reinforce brand identity.",
+      "quote": "",
+      "order": 45,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Levite Limonada",
+      "url": "/work/levite-limonada.html",
+      "image": "/assets/images/Works/Levite-Limonada/LeviteLimonadaKV.webp",
+      "hero": "/assets/images/Works/Levite-Limonada/LeviteLimonadaBanner.webp",
+      "alt": "Levite Limonada",
+      "media": [
+        {
+          "src": "/assets/images/Works/Levite-Limonada/LeviteLimonadaMockupCartel.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Levite-Limonada/LeviteLimonadaMockupCartelPlaya.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Levite-Limonada/LeviteLimonadaMockupCartelPlaya2.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Levite-Limonada/LeviteLimonadaYoga.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Levite-Limonada/LeviteLimonadaMockupCartel2.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Levite-Limonada/LeviteLimonadaMockupCartel3.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Levite-Limonada/LeviteLimonadaKV2.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Development of creative communication and visual content for Levité Limonada, featuring a fresh, dynamic graphic language to support the product’s presentation.",
+      "quote": "",
+      "order": 46,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Hogareñas",
+      "url": "/work/hogarenas.html",
+      "image": "/assets/images/Works/Hogarenas/HogarenasThumb.webp",
+      "hero": "/assets/images/Works/Hogarenas/HogarenasBanner.webp",
+      "alt": "Hogareñas",
+      "media": [
+        {
+          "src": "/assets/images/Works/Hogarenas/HogarenasColectivo.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Hogarenas/HogarenasColectivoParada.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Hogarenas/HogarenasKV.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Hogarenas/HogarenasCarteleria.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Hogarenas/HogarenasBannerKV2.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Development of creative assets and visual communication for Hogareñas, combining design and content production to strengthen product identity.",
+      "quote": "",
+      "order": 47,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Mr Pops",
+      "url": "/work/mr-pops.html",
+      "image": "/assets/images/Works/Mr-Pops/MrPopsKV.webp",
+      "hero": "/assets/images/Works/Mr-Pops/MrPopsBanner.webp",
+      "alt": "Mr Pops",
+      "media": [
+        {
+          "src": "/assets/images/Works/Mr-Pops/MrPopsKV2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Mr-Pops/MrPopsKV3.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Mr-Pops/MrPopsKV4.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Mr-Pops/MrPopsMockupSupermercadoCartel.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Mr-Pops/MrPopsKV5.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Mr-Pops/MrPopsMockupSupermercadoCaja.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Mr-Pops/MrPopsMockupSupermercadoVentana.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Development of content and graphic assets for Mr Pops, with a dynamic communication approach designed to highlight the brand’s personality.",
+      "quote": "",
+      "order": 48,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Natural Break — Arcor",
+      "url": "/work/natural-break-arcor.html",
+      "image": "/assets/images/Works/ArcorNaturalBreak/ArcorNaturalBreakThumb.webp",
+      "hero": "/assets/images/Works/ArcorNaturalBreak/ArcorNaturalBreakBanner.webp",
+      "alt": "Natural Break — Arcor",
+      "media": [
+        {
+          "src": "/assets/images/Works/ArcorNaturalBreak/ArcorNaturalBreakKV2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/ArcorNaturalBreak/ArcorNaturalBreakKV3.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/ArcorNaturalBreak/ArcorNaturalBreakKV4.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/ArcorNaturalBreak/ArcorNaturalBreakMockupCartelCalle.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/ArcorNaturalBreak/ArcorNaturalBreakMockupSachetSupermercado.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/ArcorNaturalBreak/ArcorNaturalBreakKV5.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/ArcorNaturalBreak/ArcorNaturalBreakGif.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Development of visual communication and content for Natural Break, integrating art direction, design, and graphic elements to reinforce product identity.",
+      "quote": "",
+      "order": 49,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Prestix",
+      "url": "/work/prestix.html",
+      "image": "/assets/images/Works/Prestix/PrestixLogo.webp",
+      "hero": "/assets/images/Works/Prestix/PrestixBanner.webp",
+      "alt": "Prestix",
+      "media": [
+        {
+          "src": "/assets/images/Works/Prestix/PrestixLogoColor.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prestix/PrestixIconography.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Prestix/PrestixIconography2.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Prestix/PrestixKV.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Prestix/PrestixMockupCartelVertical.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prestix/PrestixBannerCartel.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prestix/PrestixMockupCartelVertical2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prestix/PrestixBannerCartelLargo.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prestix/PrestixMockupPhone.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Prestix/PrestixMockupSocialMedia.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of creative content and communication assets for Prestix, with a graphic system designed to build visual consistency and brand recognition.",
+      "quote": "",
+      "order": 50,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Quilmes Pumas",
+      "url": "/work/quilmes-pumas.html",
+      "image": "/assets/images/Works/Quilmes-Pumas/QuilmesPumasThumb.jpg",
+      "hero": "/assets/images/Works/Quilmes-Pumas/QuilmesPumasCartelBanner.webp",
+      "alt": "Quilmes Pumas",
+      "media": [
+        {
+          "src": "/assets/images/Works/Quilmes-Pumas/QuilmesPumasKV.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Quilmes-Pumas/QuilmesPumasMockupCartelBondi.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Quilmes-Pumas/QuilmesPumasKV2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Quilmes-Pumas/QuilmesPumasMockupCancha.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of content and visual communication for Quilmes in the context of Los Pumas, connecting the brand identity with the world of rugby.",
+      "quote": "",
+      "order": 51,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Arcor Patria",
+      "url": "/work/arcor-patria.html",
+      "image": "/assets/images/Works/Arcor-Patria/ArcorPatriaThumb.webp",
+      "hero": "/assets/images/Works/Arcor-Patria/ArcorPatriaBanner.webp",
+      "alt": "Arcor Patria",
+      "media": [
+        {
+          "src": "/assets/images/Works/Arcor-Patria/ArcorPatriaSheet1.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor-Patria/ArcorPatriaSheet2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor-Patria/ArcorPatriaSheet3.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Arcor-Patria/ArcorPatriaSheet4.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Packaging design for solid candy products. Development of communication assets and visual content, combining creativity and art direction in a graphic approach inspired by national heritage.",
+      "quote": "",
+      "order": 52,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Cutex",
+      "url": "/work/cutex.html",
+      "image": "/assets/images/Works/Cutex/CutexBanner.webp",
+      "hero": "/assets/images/Works/Cutex/CutexBanner.webp",
+      "alt": "Cutex",
+      "media": [
+        {
+          "src": "/assets/images/Works/Cutex/CutexBotellas.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexEsmaltes.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexPapel.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexCartelesVerticales.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexMockupPuesto.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexMockupsRevista.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexBannersVerticales.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexExibidores.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexExibidores2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexBannerCalle.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexMockupDiario2.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexGrid.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexPapel2.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexStickers.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexGrid2.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexBotellas2.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexMockupsShopping.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexMockupDiario.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexMockupCartelCalle.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex/CutexMockupCartelesGondolas.webp",
+          "type": "image",
+          "layout": "pair"
+        }
+      ],
+      "intro": "Development of visual content and communication assets for Cutex, with art direction and design focused on highlighting the brand’s identity and aesthetic universe.",
+      "quote": "",
+      "order": 53,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Wing",
+      "url": "/work/wing.html",
+      "image": "/assets/images/Works/Wing/WingBanner.webp",
+      "hero": "/assets/images/Works/Wing/WingVentana.webp",
+      "alt": "Wing",
+      "media": [
+        {
+          "src": "/assets/images/Works/Wing/WingLogo.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingMockupVertical.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingGrid.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingMockupCartel.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingMockupCamion.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingArtesVarios.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingOficina.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingMockupPhone.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingKVFoto2.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingMockupPhone.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingComputer.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingKVFoto.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingMockupPhone2.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingIconography.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingEmbajador.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Wing/WingEmbajador2.webp",
+          "type": "image",
+          "layout": "full"
+        }
+      ],
+      "intro": "Development of visual strategy, design, and content production for Wing, creating consistent graphic communication adaptable to different digital formats.",
+      "quote": "",
+      "order": 5,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Cutex Pro",
+      "url": "/work/cutex-pro.html",
+      "image": "/assets/images/Works/Cutex-Pro/CutexProBanner.webp",
+      "hero": "/assets/images/Works/Cutex-Pro/CutexProBanner.webp",
+      "alt": "Cutex Pro",
+      "media": [
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProCartel.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProA4.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProRevista2.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProStand.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProMockupsVarios.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProRevista.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProMockupsVarios2.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProCatalogo.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProCartelSalientes.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProRevista3.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProExibidores.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProCarteles1.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProCarteles2.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Cutex-Pro/CutexProTablet.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Development of creative assets and content for Cutex Pro, with a visual language designed to communicate the line’s professional positioning.",
+      "quote": "",
+      "order": 55,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Vital Polvo",
+      "url": "/work/vital-polvo.html",
+      "image": "/assets/images/Works/Vital-Polvo/VitalPolvoBanner.webp",
+      "hero": "/assets/images/Works/Vital-Polvo/VitalPolvoBanner.webp",
+      "alt": "Vital Polvo",
+      "media": [
+        {
+          "src": "/assets/images/Works/Vital-Polvo/VitalPolvoCartelEsquina.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Vital-Polvo/VitalPolvoMamadera.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Vital-Polvo/VitalPolvoBolsoMamá.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Vital-Polvo/VitalPolvoMockupSupermercado.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Vital-Polvo/VitalPolvoMockupCochecito.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Packaging design and development of the main character for different campaign stages. Development of content and graphic communication, integrating design and art direction to highlight the product and build a consistent visual presence.",
+      "quote": "",
+      "order": 56,
+      "featured": false,
+      "featuredOrder": null
+    },
+    {
+      "name": "Alicante",
+      "url": "/work/alicante.html",
+      "image": "/assets/images/Works/Alicante/AlicanteBanner.webp",
+      "hero": "/assets/images/Works/Alicante/AlicanteBanner.webp",
+      "alt": "Alicante",
+      "media": [
+        {
+          "src": "/assets/images/Works/Alicante/AlicanteMockupSopaLista.webp",
+          "type": "image",
+          "layout": "full"
+        },
+        {
+          "src": "/assets/images/Works/Alicante/AlicanteMockupSopaListaSupermercado.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Alicante/AlicanteMockupSopaListaSupermercado2.webp",
+          "type": "image",
+          "layout": "pair"
+        },
+        {
+          "src": "/assets/images/Works/Alicante/AlicanteSopaListaArte.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Alicante/AlicanteMockupSopaListaSupermercado.webp",
+          "type": "image",
+          "layout": "bleed"
+        },
+        {
+          "src": "/assets/images/Works/Alicante/AlicanteMockupCartel.webp",
+          "type": "image",
+          "layout": "bleed"
+        }
+      ],
+      "intro": "Development of content and visual communication for Alicante, combining art direction, design, and asset production to strengthen brand identity.",
+      "quote": "",
+      "order": 57,
+      "featured": false,
+      "featuredOrder": null
+    }
+  ]
+}
