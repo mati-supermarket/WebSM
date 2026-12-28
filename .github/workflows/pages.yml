@@ -30,10 +30,10 @@ jobs:
             --exclude='.DS_Store' \
             --exclude='build.py' \
             --exclude='optimize.py' \
-            --exclude='data' \
             --exclude='README.md' \
             --exclude='Cargar proyecto*' \
             supermarket/ _site/
+          test -f _site/data/works.json
           cp CNAME _site/CNAME
           touch _site/.nojekyll
 
